@@ -63,5 +63,68 @@ export const autoEvents:CTFEvent[]=[
     "accent": "lime",
     "mark": "flag",
     "cancelled": false
+  },
+  {
+    "id": "auto-c092b3bbe09a76d8",
+    "title": "XPLOITX 2.0 (XPLOITX 2027) - National & International Cyber Security CTF",
+    "organizer": "Department of Cyber Security, Prathyusha Engineering College",
+    "summary": "XPLOITX 2.0 (XploitX 2027) - 24-Hour Premier Cybersecurity Capture The Flag Competition organized by Department of Cyber Security, Prathyusha Engineering College.",
+    "mode": "Hybrid",
+    "format": "Not announced",
+    "country": "Not announced",
+    "venue": "Prathyusha Engineering College",
+    "start": "2027-02-15T10:00:00+05:30",
+    "end": "2027-02-16T10:00:00+05:30",
+    "dateOnly": false,
+    "timezone": "UTC",
+    "officialUrl": "https://www.xploitxctf.me/",
+    "registrationUrl": null,
+    "registration": "Not announced",
+    "deadline": null,
+    "teamSize": null,
+    "cost": null,
+    "prizes": null,
+    "eligibility": "See the organizer’s rules",
+    "skill": "Not announced",
+    "categories": [],
+    "verification": "official",
+    "checkedAt": "2026-12-01T16:43:33.784Z",
+    "evidence": [
+      {
+        "field": "title",
+        "value": "XPLOITX 2.0 (XPLOITX 2027) - National & International Cyber Security CTF",
+        "url": "https://www.xploitxctf.me/",
+        "checkedAt": "2026-12-01T16:43:33.784Z",
+        "kind": "official"
+      },
+      {
+        "field": "start",
+        "value": "2027-02-15T10:00:00+05:30",
+        "url": "https://www.xploitxctf.me/",
+        "checkedAt": "2026-12-01T16:43:33.784Z",
+        "kind": "official"
+      },
+      {
+        "field": "mode",
+        "value": "Hybrid",
+        "url": "https://www.xploitxctf.me/",
+        "checkedAt": "2026-12-01T16:43:33.784Z",
+        "kind": "official"
+      },
+      {
+        "field": "end",
+        "value": "2027-02-16T10:00:00+05:30",
+        "url": "https://www.xploitxctf.me/",
+        "checkedAt": "2026-12-01T16:43:33.784Z",
+        "kind": "official"
+      }
+    ],
+    "notes": [
+      "Parsed from an approved organizer page and checked on two runs at least five hours apart.",
+      "Fees, prizes, and eligibility were not inferred from announcement text."
+    ],
+    "accent": "lime",
+    "mark": "flag",
+    "cancelled": false
   }
 ];
