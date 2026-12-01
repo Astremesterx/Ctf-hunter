@@ -1,1 +1,69 @@
-{}
+{
+  "c092b3bbe09a76d8": {
+    "event": {
+      "id": "discovered-edf1f732-10e8-421f-86eb-fb66e3ee0e08",
+      "title": "XPLOITX 2.0 (XPLOITX 2027) - National & International Cyber Security CTF",
+      "organizer": "Department of Cyber Security, Prathyusha Engineering College",
+      "summary": "XPLOITX 2.0 (XploitX 2027) - 24-Hour Premier Cybersecurity Capture The Flag Competition organized by Department of Cyber Security, Prathyusha Engineering College.",
+      "mode": "Hybrid",
+      "format": "Not announced",
+      "country": "Not announced",
+      "venue": "Prathyusha Engineering College",
+      "start": "2027-02-15T10:00:00+05:30",
+      "end": "2027-02-16T10:00:00+05:30",
+      "dateOnly": false,
+      "timezone": "UTC",
+      "officialUrl": "https://www.xploitxctf.me/",
+      "registrationUrl": null,
+      "registration": "Not announced",
+      "deadline": null,
+      "teamSize": null,
+      "cost": null,
+      "prizes": null,
+      "eligibility": "See the organizer’s rules",
+      "skill": "Not announced",
+      "categories": [],
+      "verification": "review",
+      "checkedAt": "2026-12-01T02:11:38.498Z",
+      "evidence": [
+        {
+          "field": "title",
+          "value": "XPLOITX 2.0 (XPLOITX 2027) - National & International Cyber Security CTF",
+          "url": "https://www.xploitxctf.me/",
+          "checkedAt": "2026-12-01T02:11:38.498Z",
+          "kind": "official"
+        },
+        {
+          "field": "start",
+          "value": "2027-02-15T10:00:00+05:30",
+          "url": "https://www.xploitxctf.me/",
+          "checkedAt": "2026-12-01T02:11:38.498Z",
+          "kind": "official"
+        },
+        {
+          "field": "mode",
+          "value": "Hybrid",
+          "url": "https://www.xploitxctf.me/",
+          "checkedAt": "2026-12-01T02:11:38.498Z",
+          "kind": "official"
+        },
+        {
+          "field": "end",
+          "value": "2027-02-16T10:00:00+05:30",
+          "url": "https://www.xploitxctf.me/",
+          "checkedAt": "2026-12-01T02:11:38.498Z",
+          "kind": "official"
+        }
+      ],
+      "notes": [
+        "Automatically extracted from structured event data. Human review required.",
+        "Times retain the offset supplied by the source. The organizer’s named timezone needs review."
+      ],
+      "accent": "lime",
+      "mark": "flag",
+      "cancelled": false
+    },
+    "firstSeen": "2026-12-01T02:11:38.498Z",
+    "signature": "[\"XPLOITX 2.0 (XPLOITX 2027) - National & International Cyber Security CTF\",\"2027-02-15T10:00:00+05:30\",\"2027-02-16T10:00:00+05:30\",\"Hybrid\",\"https://www.xploitxctf.me/\",false]"
+  }
+}
