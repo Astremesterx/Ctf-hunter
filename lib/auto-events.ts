@@ -88,34 +88,34 @@ export const autoEvents:CTFEvent[]=[
     "skill": "Not announced",
     "categories": [],
     "verification": "official",
-    "checkedAt": "2026-12-01T16:43:33.784Z",
+    "checkedAt": "2026-12-02T02:38:08.087Z",
     "evidence": [
       {
         "field": "title",
         "value": "XPLOITX 2.0 (XPLOITX 2027) - National & International Cyber Security CTF",
         "url": "https://www.xploitxctf.me/",
-        "checkedAt": "2026-12-01T16:43:33.784Z",
+        "checkedAt": "2026-12-02T02:38:08.087Z",
         "kind": "official"
       },
       {
         "field": "start",
         "value": "2027-02-15T10:00:00+05:30",
         "url": "https://www.xploitxctf.me/",
-        "checkedAt": "2026-12-01T16:43:33.784Z",
+        "checkedAt": "2026-12-02T02:38:08.087Z",
         "kind": "official"
       },
       {
         "field": "mode",
         "value": "Hybrid",
         "url": "https://www.xploitxctf.me/",
-        "checkedAt": "2026-12-01T16:43:33.784Z",
+        "checkedAt": "2026-12-02T02:38:08.087Z",
         "kind": "official"
       },
       {
         "field": "end",
         "value": "2027-02-16T10:00:00+05:30",
         "url": "https://www.xploitxctf.me/",
-        "checkedAt": "2026-12-01T16:43:33.784Z",
+        "checkedAt": "2026-12-02T02:38:08.087Z",
         "kind": "official"
       }
     ],
