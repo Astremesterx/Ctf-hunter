@@ -201,5 +201,12 @@
     "discoveredAt": "2026-12-02T22:08:19.779Z",
     "channel": "community",
     "summary": "Community announcement. Official organizer evidence is required before publication."
+  },
+  {
+    "title": "XPLOITX 2.0 (XPLOITX 2027) - National & International Cyber Security CTF",
+    "officialUrl": "https://www.xploitxctf.me/",
+    "sourceUrl": "https://www.xploitxctf.me/",
+    "discoveredAt": "2026-12-04T01:33:11.167Z",
+    "summary": "Official page differs from the published schedule or mode; review before changing the listing."
   }
 ]
