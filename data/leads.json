@@ -208,5 +208,12 @@
     "sourceUrl": "https://www.xploitxctf.me/",
     "discoveredAt": "2026-12-04T01:33:11.167Z",
     "summary": "Official page differs from the published schedule or mode; review before changing the listing."
+  },
+  {
+    "title": "Sponsors & Community Hub Restrooms ⇅ Escalator ⇵ Elevator Market Liberty Broad Rittenhouse Roosevelt: CTF Events Roosevelt CTF Events Whitman Franklin",
+    "officialUrl": "https://bsidesphilly.org/schedule",
+    "sourceUrl": "https://bsidesphilly.org/ctf",
+    "discoveredAt": "2026-12-04T20:53:51.874Z",
+    "summary": "Discovered with Scrapling. Official schedule and participation details need verification."
   }
 ]
